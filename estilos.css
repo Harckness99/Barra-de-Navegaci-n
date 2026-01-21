@@ -1,0 +1,69 @@
+/*https://developers.google.com/fonts/docs/material_symbols?hl=es-419*/
+.material-icons { /*Estilos para los iconos como lo recomiendan en la pagina de google*/
+    
+
+    font-family: 'Material Icons';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;  /* Preferred icon size */
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+  
+    /* Support for all WebKit browsers. */
+    -webkit-font-smoothing: antialiased;
+    /* Support for Safari and Chrome. */
+    text-rendering: optimizeLegibility;
+  
+    /* Support for Firefox. */
+    -moz-osx-font-smoothing: grayscale;
+  
+    /* Support for IE. */
+    font-feature-settings: 'liga';
+  }
+
+body{
+    font-family:sans-serif;
+}
+  .search-bar{
+    border: solid 1px #ccc; /*Agregar un bode*/
+    border-radius: 30px; /*Agregar un bode curveado*/
+    display: flex;/*hacer que los elementos se organicen de izquiera a derecha*/
+    flex-direction: row;/*Organizar en filas*/
+    align-items: center;/*Aliniar elementos en el centro*/
+    padding: 5px 10px;/*darle rellerno arriba y abado de 5 y izquierda y derecha de 10*/
+    margin: 100px auto;/*margen arriba y abado de 100 y de izquiera a derecha automatico*/
+  }
+.search-bar:focus-within{
+    border: solid 1px #aaa;
+    box-shadow: 0px 2px 5px black;
+}
+
+.search-bar input{
+    border: none;/*quitar el borde*/
+    outline: none;/*quitar el borde interno*/
+    padding: 10px;/*Relleno*/
+    font-size: 18px;/*Tamaño de la fuente*/
+    flex: 1; /*Hace que los elementos se vallan hacia la derecha en este caso los botones y deja el input en la izquierda*/
+}
+.search-bar .actions{
+    display: flex;/*Acomodar de izquierda a derecha*/
+    gap: 5px;/*Brecha entre filas o columnas*/
+}
+
+.search-bar .actions button{/*cambiar propiedades de como aparecen los botones*/
+    border: none;
+    outline: none;
+    background: none;
+    cursor: pointer;
+    color: #999;
+
+}
+.search-bar .actions button:hover{/*cambiar la propiedad de que aparece cuando pasamos el puntero por el boton*/
+    color: rgb(96, 79, 221);
+}
+
